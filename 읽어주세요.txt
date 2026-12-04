@@ -1,0 +1,20 @@
+﻿🔞 성인 전용 (19+)
+Having a HARD Time 한국어 패치 | Steam Windows판 0.5.2 · r2
+
+성인용 비주얼 노벨 Having a HARD Time을 위한 비공식 한국어 패치입니다. 게임 설치본이 필요합니다.
+
+설치
+1. 게임을 저장하고 완전히 종료합니다.
+2. Steam 라이브러리에서 Having a HARD Time을 우클릭하고 ‘관리 → 로컬 파일 보기’를 선택합니다.
+3. ZIP을 풀고 안에 있는 game 폴더를 방금 연 게임 폴더에 복사합니다. 이전 패치가 있다면 파일 덮어쓰기를 허용합니다.
+4. 설치 위치는 Having a HARD Time/game/haht_ko/typography.rpy입니다.
+5. 게임을 다시 실행하고 Settings 또는 Options의 Language에서 ‘한국어’를 선택합니다.
+
+제거
+게임을 종료하고 설치 폴더의 game/haht_ko만 삭제합니다. 이 경로는 패치가 추가한 전용 폴더입니다.
+
+r2에서 달라진 점
+이름과 호칭의 받침에 따라 조사가 바뀝니다. 부모와 교수에게 말을 거는 대사, 선택지와 문자 메시지의 인칭 표현을 다듬었습니다. 긴 대사는 줄 사이를 넓히고 단어 단위로 줄을 바꿉니다.
+
+글꼴
+화자명과 제목에는 나눔손글씨 붓, 수업 노트에는 나눔손글씨 펜을 사용합니다. 화면별 예시는 ‘글꼴 비교.png’에서 볼 수 있습니다. 동봉 글꼴의 SIL Open Font License 1.1 전문과 저작권 고지는 game/haht_ko/licenses, 출처는 game/haht_ko/font_sources.json에 있습니다.

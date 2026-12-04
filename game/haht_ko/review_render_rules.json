@@ -1,0 +1,3511 @@
+{
+ "rules": [
+  [
+   "literal",
+   "Thanks cutie",
+   "고마워,귀요미",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "You're always welcome for more",
+   "언제든지 환영해",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "As are you babe",
+   "괜찮아, 자기야",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Yippee ki-yay motherfucker!",
+   "이삐끼-야 개새끼",
+   null,
+   "이피 카이 예이, 개새끼야!"
+  ],
+  [
+   "literal",
+   "Mom's best friend's husband",
+   "엄마의 친한 친구의 남편",
+   null,
+   "엄마의 가장 친한 친구 남편"
+  ],
+  [
+   "literal",
+   "Anna's best friend's husband",
+   "안나의 친한 친구의 남편",
+   null,
+   "안나의 가장 친한 친구 남편"
+  ],
+  [
+   "literal",
+   "Mom's best friend",
+   "엄마의 친한 친구",
+   null,
+   "엄마의 가장 친한 친구"
+  ],
+  [
+   "literal",
+   "Anna's best friend",
+   "안나의 친한 친구",
+   null,
+   "안나의 가장 친한 친구"
+  ],
+  [
+   "literal",
+   "Friend of a friend",
+   "친구의 친구",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Best friend's boyfriend",
+   "친한 친구의 남자친구",
+   null,
+   "가장 친한 친구의 남자친구"
+  ],
+  [
+   "literal",
+   "Jane's Playlist",
+   "제인의 플레이리스트",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Age:",
+   "나이:",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Relation to you:",
+   "너와 관계:",
+   null,
+   "너와의 관계:"
+  ],
+  [
+   "literal",
+   "Favourite movie:",
+   "좋아하는 영화:",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Likes:",
+   "좋아하는 것:",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Occupation:",
+   "직업:",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Relationship status:",
+   "관계 상태:",
+   null,
+   "연애·혼인 상태:"
+  ],
+  [
+   "literal",
+   "Fetishes:",
+   "페티시즈:",
+   null,
+   "페티시:"
+  ],
+  [
+   "literal",
+   "Dislikes:",
+   "싫어하는 것:",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Bios:",
+   "바이오스:",
+   null,
+   "인물 소개:"
+  ],
+  [
+   "literal",
+   "knows",
+   "알기",
+   null,
+   "알고 있음"
+  ],
+  [
+   "literal",
+   "doesn't know",
+   "모르기",
+   null,
+   "모름"
+  ],
+  [
+   "literal",
+   "Just cause I love",
+   "그냥 내가 사랑하니까",
+   null,
+   null
+  ],
+  [
+   "regex",
+   "\\bHi\\b",
+   "안녕",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "here. I really am so sorry about before!",
+   "여기. 난 전에 정말 미안해!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "are you doing ok...?",
+   "잘 지내...?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I am indeed. What can I help you with?",
+   "그래. 무엇을 도와 줄까?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Of course, what's the matter?",
+   "물론이죠, 무슨 일이야",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I didn't know you knew",
+   "난 네가 아는 걸 몰랐어",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "as discussed on the phone, the address for Oxyzone Pharmaceuticals is as follows:",
+   "휴대폰으로 설명한 옥시존 파마슈티컬스의 주소는 다음과 같아:",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Trison Blvd.",
+   "트리슨 블브드",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Vashville, AN 32321-1298",
+   "바슈빌, AN 32321-1298",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Love/like towards you",
+   "널 향한 사랑하기/좋아하기",
+   null,
+   "너에 대한 애정/호감"
+  ],
+  [
+   "literal",
+   "Corruption/lust",
+   "부패/정염",
+   null,
+   "타락/욕정"
+  ],
+  [
+   "literal",
+   "Love towards another",
+   "다른 사람에 대한 사랑",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Unlocked scenes",
+   "잠금 해제된 장면",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Locked",
+   "잠겨 있음",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Secret",
+   "비밀",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Jane",
+   "제인",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Dean",
+   "딘",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "If you meet an asshole in the morning, you've met an asshole. If you meet assholes all day, you're the asshole.",
+   "아침에 나쁜 놈을 만나면 나쁜 놈을 만났어. 하루 종일 나쁜 놈을 만난다면 네가 나쁜 놈이야.",
+   null,
+   "아침에 개자식 하나를 만났다면 그냥 개자식 하나 만난 거야. 하루 종일 개자식만 만난다면 네가 개자식인 거야."
+  ],
+  [
+   "literal",
+   "Literally you",
+   "그대로 너",
+   null,
+   "말 그대로 너"
+  ],
+  [
+   "literal",
+   "The Prestige",
+   "더 프레스티지",
+   null,
+   "프레스티지"
+  ],
+  [
+   "literal",
+   "Girls, chemistry, hiking, running, puzzles",
+   "여자, 화학, 등산, 달리기, 퍼즐",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Student",
+   "학생",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Single",
+   "미혼자",
+   null,
+   "애인 없음"
+  ],
+  [
+   "literal",
+   "Bullies, politics, snobs",
+   "불량배, 정치, 속물",
+   null,
+   "남을 괴롭히는 사람, 정치, 속물"
+  ],
+  [
+   "literal",
+   "I think I would call myself a good person... but then again, who wouldn't? Anyways, I'm just an ordinary 19 year old girl, who happens to be pretty good at chemistry. Unfortunately not the kind that lands me a girlfriend...",
+   "내가 좋은 사람이라고 할 것 같은데...또 누가 그러지 않겠어? 어쨌든, 난 화학을 꽤 잘하는 평범한 19살 소녀야. 불행히도 나에게 여자친구를 만들어주는 그런 종류는 아니야...",
+   null,
+   "난 내가 좋은 사람이라고 할 것 같아... 하긴, 누가 안 그러겠어? 아무튼 난 화학을 꽤 잘하는 평범한 19살 여자야. 아쉽게도 여자친구를 사귀는 데 필요한 케미는 별개지만..."
+  ],
+  [
+   "literal",
+   "Marianne",
+   "마리안",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Solomon",
+   "솔로몬",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Never make the same mistake twice, make it three or four times just to be sure.",
+   "같은 실수를 두 번 저지르지 마. 확실히 하기 위해 세 번이나 네 번 저질러.",
+   null,
+   "같은 실수를 두 번 저지르지 마. 확실히 하려면 세네 번은 저질러야지."
+  ],
+  [
+   "literal",
+   "The Big Lebowski",
+   "더 빅 리보스키",
+   null,
+   "위대한 레보스키"
+  ],
+  [
+   "literal",
+   "Gym, comedies, going out, sweets",
+   "체육관, 코미디, 외출, 과자",
+   null,
+   "헬스장, 코미디, 놀러 다니기, 단것"
+  ],
+  [
+   "literal",
+   "Has a boyfriend",
+   "남자친구 있음",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "The french",
+   "프랑스",
+   null,
+   "프랑스 사람들"
+  ],
+  [
+   "literal",
+   "best friend. We met as kids and have been inseparable since. She's incredibly fun to be around and surprisingly caring when it counts.",
+   "친한 친구야. 우린 어렸을 때 만났고 그 이후로 헤어질 수 없었어. 그녀는 함께 있으면 정말 즐거운 사람이고 중요한 순간에는  배려심이 많이 있어.",
+   null,
+   "가장 친한 친구야. 어릴 때 만나서 그때부터 줄곧 붙어 다녔어. 같이 있으면 정말 재밌고, 중요한 순간엔 의외로 잘 챙겨 줘."
+  ],
+  [
+   "literal",
+   "My friend... what have I done...?",
+   "내 친구... 내가 무슨 짓을 했어...?",
+   null,
+   "내 친구... 내가 무슨 짓을 한 거지...?"
+  ],
+  [
+   "literal",
+   "Best friend",
+   "친한 친구",
+   null,
+   "절친"
+  ],
+  [
+   "literal",
+   "Anna",
+   "안나",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Doe",
+   "도",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "All that we love deeply becomes a part of us.",
+   "우리가 깊이 사랑하는 모든 것은 우리의 일부야.",
+   null,
+   "우리가 깊이 사랑하는 모든 것은 우리의 일부가 돼."
+  ],
+  [
+   "literal",
+   "What we have once enjoyed we can never lose.",
+   "우리가 한때 즐겼던 것은 결코 잃을 수 없어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Before Sunset",
+   "일몰 전에",
+   null,
+   "비포 선셋"
+  ],
+  [
+   "literal",
+   "Cooking, yoga, reading, movies, dancing",
+   "요리, 요가, 독서, 영화, 춤",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Administrative assistant",
+   "행정 보조원",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Widowed",
+   "과부",
+   null,
+   "사별"
+  ],
+  [
+   "literal",
+   "Driving, violence",
+   "운전, 폭력",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is my",
+   "나의",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "she's caring, attentive and fun to be around. I chose to stay living with her instead of going into dorms because we both really enjoy each other's presence and I didn't want to leave her all alone. She always wants the best for me and I couldn't be any happier to have her in my life.",
+   "그녀는 다른 사람에게 신경 쓰고, 성격이 세심하고, 재미있는 사람이야. 난 기숙사에 사는 대신 그녀와 함께 살기로 결정했어. 왜냐하면 우리 둘 다 서로의 존재를 정말 즐기고 난 그녀를 혼자 두고 싶지 않았기 때문이야.",
+   null,
+   "다정하고 세심하고, 같이 있으면 즐거워. 우리 둘 다 같이 지내는 걸 정말 좋아하고 혼자 두고 싶지도 않아서, 기숙사에 들어가는 대신 계속 같이 살기로 했어. 언제나 내가 잘되길 바라 줘서, 이 사람이 내 곁에 있다는 게 정말 행복해."
+  ],
+  [
+   "literal",
+   "Peter",
+   "피터",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Higgins",
+   "히긴스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "They don't think it be like it is but it do.",
+   "그들은 그것이 사실이 아니라고 생각하지만 사실은 그렇지 않아.",
+   null,
+   "다들 그게 그런 줄은 모르는데, 그게 그렇다니까."
+  ],
+  [
+   "literal",
+   "Hot Tub Time Machine",
+   "핫 터브 타임머신",
+   null,
+   "온천탕 타임머신"
+  ],
+  [
+   "literal",
+   "Video games, memes, anime, museums",
+   "비디오 게임, 밈, 애니메이션, 박물관",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Has a girlfriend",
+   "여자친구 있음",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Bugs, snakes, diarrhea, bad wi-fi",
+   "벌레, 뱀, 설사, 나쁜 와이파이",
+   null,
+   "벌레, 뱀, 설사, 잘 안 터지는 와이파이"
+  ],
+  [
+   "literal",
+   "피터 is 마리안's boyfriend.",
+   "피터는 마리안의 남자친구야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "He's kind of nerdy and seems to make",
+   "그는 좀 괴짜스러운 것 같아.",
+   null,
+   "좀 너드 같은 면이 있고,"
+  ],
+  [
+   "literal",
+   "happy. So far I think he seems like a decent enough dude.",
+   "행복해. 지금까지는 괜찮은 녀석인 것 같아.",
+   null,
+   "을 행복하게 해 주는 것 같아. 지금까지 본 바로는 꽤 괜찮은 녀석 같아."
+  ],
+  [
+   "literal",
+   "Lucas",
+   "루카스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Davidsons",
+   "데이비슨",
+   null,
+   "데이비슨스"
+  ],
+  [
+   "literal",
+   "Let your plans be dark and impenetrable as night, and when you move, fall like a thunderbolt.",
+   "계획을 밤처럼 어둡고 뚫을 수 없게 하고, 움직일 때는 벼락처럼 떨어지도록 해.",
+   null,
+   "계획은 밤처럼 어두워 누구도 꿰뚫어 보지 못하게 하고, 움직일 때는 벼락처럼 내리쳐."
+  ],
+  [
+   "literal",
+   "Friend",
+   "친구",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Best친구s",
+   "BestFriends",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "The Lord of The Rings",
+   "반지의 제왕",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "D&D, Reading, Directing, History",
+   "D&D, 독서, 연출, 역사",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Moths, Serious people, Peasants",
+   "나방, 진지한 사람들, 농부",
+   null,
+   "나방, 진지한 사람들, 평민"
+  ],
+  [
+   "literal",
+   "can be a bit weird sometimes but he's a pretty fun guy to be around. He runs a D&D club at university but somehow I'm the only other member...",
+   "가끔은 좀 이상할 때도 있지만 그는 함께 있으면 매우 즐거운 사람이야. 그는 대학에서 D&D 동아리를 운영하는데, 어떻게 된 일인지 그 외에는 내가 유일한 멤버인 거야...",
+   null,
+   "가끔 좀 별나긴 해도 같이 있으면 꽤 재밌어. 대학에서 D&D 동아리를 운영하는데, 어쩐 일인지 동아리에는 걔랑 나뿐이야..."
+  ],
+  [
+   "literal",
+   "Lisa",
+   "리사",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Clint",
+   "클린트",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Nothing shakes the smiling heart.",
+   "웃는 마음을 흔드는 것은 없어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Crush",
+   "크러시",
+   null,
+   "좋아하는 사람"
+  ],
+  [
+   "literal",
+   "The Pursuit of Happyness",
+   "행복의 추구",
+   null,
+   "행복을 찾아서"
+  ],
+  [
+   "literal",
+   "Selflessness, nature, long walks, empathy",
+   "이타심, 자연, 장거리 산책, 공감",
+   null,
+   "이타심, 자연, 긴 산책, 공감"
+  ],
+  [
+   "literal",
+   "Narcissism, apathy, greed, conspiracies",
+   "자기애, 무관심, 탐욕, 음모",
+   null,
+   "자기 도취, 무관심, 탐욕, 음모"
+  ],
+  [
+   "literal",
+   "리사... ah 리사... truly the definition of perfection! Her smile alone makes me weak in my knees. She's absolutely beautiful, smart, energetic, always has a smile on her face, and most importantly has a very warm and kind personality.",
+   "리사... 아, 리사... 정말 완벽함의 정의야! 그녀의 미소만으로도 무릎에 힘이 없어져. 그녀는 절대적으로 아름답고, 똑똑하고, 에너지가 넘치고, 항상 얼굴에 미소를 띠고 있으며, 가장 중요한 것은 매우 따뜻하고 친절한 성격을 가지고 있어.",
+   null,
+   "리사... 아, 리사... 완벽 그 자체야! 미소만 봐도 다리에 힘이 풀려. 정말 예쁘고 똑똑하고 활기차고, 늘 웃는 얼굴이야. 무엇보다 성격이 정말 따뜻하고 다정해."
+  ],
+  [
+   "literal",
+   "Hannah",
+   "한나",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Pollin",
+   "폴린",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Bully",
+   "깡패",
+   null,
+   "날 괴롭히는 애"
+  ],
+  [
+   "literal",
+   "American Psycho",
+   "아메리칸 사이코",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Teasing, freedom, sex, bluntness",
+   "놀림, 자유, 섹스, 솔직함",
+   null,
+   "놀리기, 자유, 섹스, 직설적인 말"
+  ],
+  [
+   "literal",
+   "Shyness, diplomacy, studying, tradition",
+   "수줍음, 외교, 공부, 전통",
+   null,
+   "수줍음, 에둘러 말하기, 공부, 전통"
+  ],
+  [
+   "literal",
+   "... a real piece of work... She keeps making my life a living hell and I feel like I might just snap at her one day...",
+   "... 진짜 훌륭한 작품이야... 그녀는 내 지옥처럼 인생을  만들고 있고 언젠가는 그녀에게 화를 낼 것 같아...",
+   null,
+   "... 진짜 골치 아픈 애야... 자꾸 내 인생을 지옥으로 만드는데, 언젠가 걔한테 폭발할 것 같아..."
+  ],
+  [
+   "literal",
+   "Jake",
+   "제이크",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "제이크T",
+   "JakeT",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Tilestone",
+   "타일스톤",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "If you can't explain something in a few words, try fewer.",
+   "몇 마디로 설명할 수 없는 것이 있다면 적게 해봐.",
+   null,
+   "몇 마디로 설명이 안 되면, 말을 더 줄여 봐."
+  ],
+  [
+   "literal",
+   "Terminator 2: Judgment Day",
+   "터미네이터2: 심판의 날",
+   null,
+   "터미네이터 2: 심판의 날"
+  ],
+  [
+   "literal",
+   "Football",
+   "축구",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Fellow student",
+   "동료 학생",
+   null,
+   "같은 학교 학생"
+  ],
+  [
+   "literal",
+   "Not much to say about 제이크, he's got this 'cool guy' air about him and doesn't really talk a whole lot.",
+   "제이크에 대해 할 말은 별로 없어. 그는 '멋진 남자'라는 분위기를 가지고 있고, 실제로는 그렇게 많이 말하지 않어.",
+   null,
+   "제이크에 대해선 딱히 할 말이 없어. '쿨한 남자' 같은 분위기가 있고, 말수도 적어."
+  ],
+  [
+   "literal",
+   "Himiko",
+   "히미코",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Kante",
+   "칸테",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Enjoy the little things, for one day you may look back and realize they were the big things.",
+   "언젠가 돌아보고 그것들이 큰 것들이라는 것을 깨달을 수 있기 때문에 작은 것들을 즐겨.",
+   null,
+   "소소한 것들을 즐겨. 언젠가 돌아보면 그게 실은 중요한 것들이었다는 걸 깨달을지도 모르니까."
+  ],
+  [
+   "literal",
+   "seems like a sweet girl, I just don't know her that well. She's very quiet and often keeps to herself.",
+   "그녀는 착한 여자인 것 같은데 난 그녀를 잘 모르겠어. 그녀는 매우 조용하고 종종 혼자 지내는 편이야.",
+   null,
+   "상냥한 애 같아. 아직 잘 아는 사이는 아니야. 말수가 아주 적고 혼자 지낼 때가 많아."
+  ],
+  [
+   "literal",
+   "Rachel",
+   "레이첼",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Turner",
+   "터너",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Science may set limits to knowledge, but should not set limits to imagination.",
+   "과학은 지식에 한계를 설정할 수도 있지만, 상상력에 한계를 설정해서는 안 돼.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Teacher",
+   "선생님",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Chemistry professor",
+   "화학과 교수",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is one of the best teacher's I've ever had! She's incredibly smart and also really passionate about chemistry. She's currently allowing me and 마리안 to use university equipment for some more advanced experiments outside of school hours, which is super cool of her.",
+   "그녀는  최고의 선생님 중에 하나야! 그녀는 엄청나게 똑똑하고 화학에 대해서도 정말 열정적인 사람이야. 마리안느는 현재 저와 마리안느가 학교 시간 외에 좀 더 발전된 실험을 위해 대학 장비를 사용하도록 허용하고 있는데, 마리안느는 정말 멋있는 여자야.",
+   null,
+   "지금껏 만난 선생님 중 손에 꼽을 만큼 훌륭한 분이야! 정말 똑똑하시고 화학에 대한 열정도 대단해. 요즘은 나랑 마리안이 수업이 없는 시간에 한 단계 더 어려운 실험을 할 수 있게 대학 장비를 쓰게 해 주셔. 정말 멋진 분이야."
+  ],
+  [
+   "literal",
+   "Lateshya",
+   "라테시아",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Jackson",
+   "잭슨",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Hey, we can't all be queens. Someone has to clap when I pass by.",
+   "야, 우리 다 여왕이 될 수는 없잖아. 지나가면 누가 박수 쳐줘야 돼.",
+   null,
+   "야, 우리 다 여왕이 될 수는 없잖아. 누군가는 내가 지나갈 때 박수를 쳐 줘야 하잖아."
+  ],
+  [
+   "literal",
+   "라테시아 has a fiery soul, much like her hair. At least I think, I don't really know her that well...",
+   "라테샤는 그녀의 머리카락처럼 불같은 영혼을 가지고 있어. 적어도 내 생각엔, 난 그녀를 그렇게 잘 알지 못해.",
+   null,
+   "라테시아는 머리색만큼이나 성격도 불같아. 적어도 내가 보기엔 그래. 사실 잘 아는 사이는 아니거든..."
+  ],
+  [
+   "literal",
+   "Olivia",
+   "올리비아",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Rogers",
+   "로저스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I don't run to add days to my life, I run to add life to my days.",
+   "난 내 삶에 날을 더하기 위해 뛰지 않는데 난 나의 날들에 삶을 더하기 위해 뛰어.",
+   null,
+   "오래 살려고 뛰는 게 아니야. 하루하루를 더 생생하게 살려고 뛰는 거야."
+  ],
+  [
+   "literal",
+   "is very athletic which is nice considering she's my P.E. teacher. In fact, she's an ex-olympic runner.",
+   "그녀는 운동을 아주 잘하고 내 착한 체육교사야. 사실 그녀는 전 올림픽 선수였어.",
+   null,
+   "운동을 정말 잘해. 내 체육 선생님이니 그건 다행이지. 사실 올림픽에 출전했던 육상 선수야."
+  ],
+  [
+   "literal",
+   "P.E. teacher",
+   "체육교사",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Ryu",
+   "류",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Matsumoto",
+   "마츠모토",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Kindness",
+   "친절",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Pressure, expectations",
+   "압박, 기대",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "If the skies were able to dream, they would dream of dragons.",
+   "하늘이 꿈을 꿀 수 있다면, 용을 꿈꾸겠구나.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is incredibly fit and always loves physical activities. Besides that he's actually a pretty down to earth guy.",
+   "그는 믿을 수 없을 정도로 건강하고 항상 신체 활동을 좋아해. 게다가 그는 사실 꽤 현실적인 사람이야.",
+   null,
+   "체력이 대단하고 몸 움직이는 걸 무척 좋아해. 또 의외로 꽤 소탈한 사람이야."
+  ],
+  [
+   "literal",
+   "Lenny",
+   "레니",
+   null,
+   null
+  ],
+  [
+   "regex",
+   "\\bLong\\b",
+   "렁",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Dude, where's my car?",
+   "친구, 내 차 어디에 있어?",
+   null,
+   "야, 내 차 어디 있어?"
+  ],
+  [
+   "literal",
+   "Greg",
+   "그렉",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Thatcher",
+   "태처",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "If you were in the wild, I would attack you, even if you weren't in my food chain. I would go out of my way to attack you. If I were a lion and you were a tuna, I would swim out in the middle of the ocean and freaking eat you. And then I'd bang your tuna girlfriend.",
+   "네가 야생에 있다면, 네가 내 먹이 사슬에 있지 않더라도, 난 널 공격할 거야. 난 널 공격하기 위해 최선을 다할 거야. 내가 사자이고 네가 참치라면 바다 한가운데로 헤엄쳐 나와 널 무섭게 잡아먹을 거야. 그리고 난 네 참치 여자친구를 섹스할 거야.",
+   null,
+   "네가 야생에 있다면 내 먹이 사슬에 속하지 않더라도 널 공격할 거야. 굳이 찾아가서라도 널 공격할 거라고. 내가 사자고 네가 참치라면 바다 한가운데까지 헤엄쳐 가서 기어이 널 잡아먹을 거야. 그러고 나선 네 참치 여자친구랑 떡 칠 거야."
+  ],
+  [
+   "literal",
+   "I don't really know 그렉 that well yet, but he strikes me as a bit of a weird guy.",
+   "아직 그렉을 잘 알지는 못하지만, 그는 날 좀 이상한 사람으로 생각해.",
+   null,
+   "아직 그렉을 잘 모르지만, 좀 별난 사람 같아."
+  ],
+  [
+   "literal",
+   "William",
+   "윌리엄",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Parker",
+   "파커",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Family is not an important thing. It's everything.",
+   "가족은 중요한게 아니라 전부야.",
+   null,
+   "가족은 중요한 게 아니라 전부야."
+  ],
+  [
+   "literal",
+   "Neighbour",
+   "이웃",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is our new next door neighbour.",
+   "그는 우리의 새로운 옆집 이웃이야.",
+   null,
+   "우리 옆집에 새로 이사 온 사람이야."
+  ],
+  [
+   "literal",
+   "Elizabeth",
+   "엘리자베스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Mason",
+   "메이슨",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "It doesn't matter how big our house is; it matters that there is love in it.",
+   "우리 집이 얼마나 큰지는 중요하지 않고 사랑이 있다는 것이 중요해.",
+   null,
+   null
+  ],
+  [
+   "regex",
+   "\\bEve\\b",
+   "이브",
+   null,
+   null
+  ],
+  [
+   "regex",
+   "\\bFox\\b",
+   "폭스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Superbad",
+   "슈퍼 배드",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Socializing, hanging out",
+   "사교, 외출",
+   null,
+   "사람들과 어울리기, 같이 놀기"
+  ],
+  [
+   "literal",
+   "Sing like no one's listening, love like you've never been hurt, dance like nobody's watching, and live like it's heaven on earth.",
+   "아무도 듣지 않는 것처럼 노래하고, 아무도 상처받지 않은 것처럼 사랑하고, 아무도 보지 않는 것처럼 춤추고, 지상낙원인 것처럼 살아봐.",
+   null,
+   "아무도 듣지 않는 것처럼 노래하고, 상처받은 적 없는 것처럼 사랑하고, 아무도 보지 않는 것처럼 춤추고, 지상낙원에 있는 것처럼 살아봐."
+  ],
+  [
+   "literal",
+   "Adam",
+   "아담",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Payne",
+   "페이네",
+   null,
+   "페인"
+  ],
+  [
+   "literal",
+   "Plumber",
+   "파이프",
+   null,
+   "배관공"
+  ],
+  [
+   "literal",
+   "If you want the rainbow, you gotta put up with the rain.",
+   "무지개를 원한다면 비를 참아야 해.",
+   null,
+   "무지개를 보고 싶으면 비를 견뎌야 해."
+  ],
+  [
+   "literal",
+   "Farah",
+   "파라",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Rafiq",
+   "라피크",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Faith is patience during difficulty and thankfulness during prosperity.",
+   "믿음은 어려울 때는 인내이고, 번영할 때는 감사야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is a serious and studious young girl. She has some rare beautiful blue eyes for a middle eastern girl.",
+   "그녀는 진지하고 공부가 많은 어린 소녀야. 그녀는 중동 소녀로서는 드물게 아름다운 푸른 눈을 가졌어.",
+   null,
+   "진지하고 공부를 열심히 하는 젊은 여자야. 중동계 여자에게는 드문 푸른 눈을 가졌는데, 정말 아름다워."
+  ],
+  [
+   "literal",
+   "Larissa",
+   "라리사",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Grey",
+   "그레이",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Thinking of you keeps me awake. Dreaming of you keeps me asleep. Being with you keeps me alive.",
+   "널 생각하면 잠이 안 와. 널 꿈꾸면 잠이 와. 너와 함께 있으면 살아나.",
+   null,
+   "널 생각하면 잠이 안 와. 네 꿈을 꾸는 동안엔 잠에서 깨지 않아. 너와 함께 있으면 살아갈 수 있어."
+  ],
+  [
+   "literal",
+   "Professor of Ethics",
+   "윤리학 교수",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Newlywed",
+   "신혼부부",
+   null,
+   "신혼"
+  ],
+  [
+   "literal",
+   "is our professor of Ethics, which honestly still feels like a vague subject to me. She and Noah are known as 'the lovers' of Wentford University.",
+   "그녀는 윤리학과 교수인데, 솔직히 아직도 내게는 모호한 주제로 느껴져. 그녀와 노아는 웬트포드 대학의 '연인'으로 알려져 있어.",
+   null,
+   "우리 윤리학 교수님이야. 솔직히 윤리학은 내겐 아직도 감이 잘 안 오는 과목이야. 노아와 함께 웬트포드 대학교의 '연인'으로 통하는 분이야."
+  ],
+  [
+   "literal",
+   "Noah",
+   "노아",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Hayes",
+   "헤이스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I saw that you were perfect, and so I loved you. Then I saw that you were not perfect and I loved you even more.",
+   "난 네가 완벽하다는 것을 보았으면 널 사랑했어. 그리고 난 네가 완벽하지 않다는 것을 보았으면 난 널을 더 사랑했어.",
+   null,
+   "네가 완벽해 보여서 사랑에 빠졌어. 그러다 네가 완벽하지 않다는 걸 알게 됐고, 널 더 사랑하게 됐어."
+  ],
+  [
+   "literal",
+   "Professor of Economics",
+   "경제학과 교수",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is our professor of Economics. He and 라리사 are known as 'the lovers' of Wentford University.",
+   "그는 우리의 경제학 교수야. 그와 라리사는 웬트포드 대학의 '연인'으로 알려져 있어.",
+   null,
+   "우리 경제학 교수님이야. 라리사와 함께 웬트포드 대학교의 '연인'으로 통하는 분이야."
+  ],
+  [
+   "literal",
+   "Darlene",
+   "달린",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Keller",
+   "켈러",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "A dead end street is a good place to turn around.",
+   "막다른 길은 방향을 바꾸기에 좋은 곳이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "University staff",
+   "대학 직원",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Phantom pooper",
+   "팬텀 푸퍼",
+   null,
+   "정체불명의 똥쟁이"
+  ],
+  [
+   "literal",
+   "Receptionist",
+   "리셉셔니스트",
+   null,
+   "안내 데스크 직원"
+  ],
+  [
+   "literal",
+   "is our University's receptionist. It continues to surprise me how much shit she has to deal with, poor woman...",
+   "그녀는 우리 대학의 리셉셔니스트야. 그녀가 얼마나 많은 나쁜 일을 처리해야 하는지가 계속 놀라워. 불쌍한 여자...",
+   null,
+   "우리 대학 안내 데스크에서 일해. 어쩜 그렇게 온갖 똥 같은 일을 다 처리하는지 매번 놀라워. 안됐어..."
+  ],
+  [
+   "literal",
+   "Seiko",
+   "세이코",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Aiko",
+   "아이코",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Whoever said that money can't buy happiness simply didn't know where to go shopping.",
+   "돈으로 행복을 살 수 없다고 말하는 사람은 어디로 쇼핑을 가야 할지 몰랐을 뿐이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is part of our university's 'mean girls tri-fecta'. I have to admit that she has some incredible curves though.",
+   "그녀는 우리 대학의 '비열한 소녀'에 속해 있어. 하지만 그녀는 놀라운 몸매를 가지고 있다는 것을 인정해야 해.",
+   null,
+   "우리 대학의 '못된 여자애 삼인방' 중 하나야. 그래도 굴곡 있는 몸매가 끝내준다는 건 인정해야겠어."
+  ],
+  [
+   "literal",
+   "Gabriela",
+   "가브리엘라",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Herrera",
+   "에레라",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Some of the best moments in life are the ones you can't tell anyone about.",
+   "인생에서 최고의 순간 중 일부는 누구에게도 말할 수 없는 순간이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is part of our university's 'mean girls tri-fecta'. We used to be great friends back in elementary school, but I guess we kind of grew apart...",
+   "그녀는 우리 대학의 '비열한 소녀'의 일원이야. 우린 초등학교 때 좋은 친구였지만, 난 우리가 좀 멀어졌다고 생각해...",
+   null,
+   "우리 대학의 '못된 여자애 삼인방' 중 하나야. 초등학생 땐 정말 친했는데, 어쩌다 보니 좀 멀어진 것 같아..."
+  ],
+  [
+   "literal",
+   "Tiffany",
+   "티파니",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Brooks",
+   "브룩스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "An orgasm a day keeps the worries away.",
+   "오르가즘 하루는 걱정을 덜어줘.",
+   null,
+   "하루 한 번 오르가즘이면 걱정이 싹 달아나."
+  ],
+  [
+   "literal",
+   "is part of our university's 'mean girls tri-fecta', in fact she's basically their leader. She definitely rivals 한나 for biggest bitch on campus.",
+   "그녀는 우리 대학의 '비열한 소녀'의 일원이고, 사실 그녀는 기본적으로 그들의 리더야. 그녀는 학교에서 가장 나쁜년을 위해 한나와 확실히 경쟁해.",
+   null,
+   "우리 대학의 '못된 여자애 삼인방' 중 하나인데, 사실상 걔들 대장이야. 학교에서 제일 못된 년이라면 한나랑 막상막하야."
+  ],
+  [
+   "literal",
+   "Lynn",
+   "린",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Anagorn",
+   "아나곤",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Don't trust anyone who doesn't hate themselves at least a little bit",
+   "자신을 조금이라도 미워하지 않는 사람을 믿지 마.",
+   null,
+   "자기 자신을 조금도 미워하지 않는 사람은 믿지 마."
+  ],
+  [
+   "literal",
+   "All I really know about 린 is that she has red hair, some tattoos, and is a smoker.",
+   "내가 린에 대해 정말 아는 것은 빨간 머리가 있고 문신이 있고 흡연자라는 것뿐이야.",
+   null,
+   "린에 대해 아는 거라곤 빨간 머리에 문신 몇 개가 있고 담배를 피운다는 것뿐이야."
+  ],
+  [
+   "literal",
+   "Also apparently isn't a fan of saying hi back.",
+   "또한 분명히 인사하는 것을 좋아하지 않아.",
+   null,
+   "그리고 보아하니 인사를 받아 주는 건 별로 안 좋아하나 봐."
+  ],
+  [
+   "literal",
+   "Vivian",
+   "비비안",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Henderson",
+   "헨더슨",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Who needs self-awareness when I can make you aware of me instead?",
+   "내가 너에게 자신을 알리면 되는데 왜 자신을 알 필요가 있겠어?",
+   null,
+   "네가 나를 의식하게 만들 수 있는데, 내가 굳이 나 자신을 돌아볼 필요가 있겠어?"
+  ],
+  [
+   "literal",
+   "Yoga, Sunbathing, Swimming, Social media",
+   "요가, 일광욕, 수영, 소셜 미디어",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Influencer",
+   "인플루언서",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Married",
+   "기혼",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Socialism, The poor, Vaccinations",
+   "사회주의, 가난한 사람, 예방접종",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is a very successful influencer.",
+   "그녀는 매우 성공한 인플루언서야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Foot fetish",
+   "발 페티쉬",
+   null,
+   "발 페티시"
+  ],
+  [
+   "literal",
+   "I don't think I know anyone with more followers than her on Eterni.",
+   "난 이터니에서 그녀보다 더 많은 팔로워를 가진 사람은 없는 것 같아.",
+   null,
+   "내가 아는 사람 중에 그 사람보다 이터니 팔로워가 많은 사람은 없는 것 같아."
+  ],
+  [
+   "literal",
+   "Besides that, she's married to",
+   "게다가, 그녀는 결혼을 했어.",
+   null,
+   "그 밖에 배우자는"
+  ],
+  [
+   "literal",
+   "lives in an amazing dream house and somehow is",
+   "놀라운 꿈의 집에 살고 있지만 불행복해.",
+   null,
+   "이고, 꿈에나 나올 법한 멋진 집에서 살고 있어. 어쩐 일인지"
+  ],
+  [
+   "regex",
+   "\\bChris\\b",
+   "크리스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "The best way to predict the future is to create it.",
+   "미래를 예측하는 가장 좋은 방법은 그것을 만드는 것이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Swimming, Investing",
+   "수영, 투자",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Hotel Chain Owner",
+   "호텔 체인 소유자",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "크리스 owns a successful hotel chain and is married to",
+   "크리스는 성공적인 호텔 체인의 소유주이고 결혼했어.",
+   null,
+   "크리스는 잘나가는 호텔 체인의 소유주야. 배우자는"
+  ],
+  [
+   "literal",
+   "Veronica",
+   "베로니카",
+   null,
+   null
+  ],
+  [
+   "regex",
+   "\\bPrice\\b",
+   "프라이스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Vfor베로니카",
+   "VforVeronica",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Education is the passport to the future, for tomorrow belongs to those who prepare for it today.",
+   "교육은 미래의 여권이야. 내일은 오늘을 준비하는 사람들에게 속하기 때문이야.",
+   null,
+   "교육은 미래로 가는 여권이야. 내일은 오늘 준비하는 사람들의 것이니까."
+  ],
+  [
+   "literal",
+   "Wentford University Principal",
+   "웬트포드 대학교 교장",
+   null,
+   "웬트포드 대학교 총장"
+  ],
+  [
+   "literal",
+   "Principal",
+   "교장",
+   null,
+   "총장"
+  ],
+  [
+   "literal",
+   "베로니카 is the principal of",
+   "베로니카는 교장이야",
+   null,
+   "베로니카가 총장으로 있는 곳은"
+  ],
+  [
+   "literal",
+   "She's a very intelligent, polite and kind woman.",
+   "그녀는 매우 지적이고 예의 바르고 친절한 여자야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Penelope",
+   "페넬로페",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Crawford",
+   "크로포드",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "When my blood runs black as the moonless night, and my heartbeat sounds as the Warriors march, only then may you say, I've had enough coffee.",
+   "내 피가 달 없는 밤처럼 검게 흐르고 내 심장이 전사들의 행진처럼 고동칠 때 커피 충분히 마셨다고 했어.",
+   null,
+   "내 피가 달 없는 밤처럼 검게 흐르고 심장 고동이 전사들의 행군 소리처럼 울릴 때, 그때야 내가 커피를 충분히 마셨다고 말해도 돼."
+  ],
+  [
+   "literal",
+   "Co-worker",
+   "동료",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Waitress",
+   "웨이트리스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "페넬로페 works at ",
+   "페넬로페는...에서 일해",
+   null,
+   "페넬로페가 일하는 곳은 "
+  ],
+  [
+   "literal",
+   "and is the one that hired me, so from now on I guess we're co-workers.",
+   "그리고 그녀는 날 고용한 사람이니까 이제부터 우린 동료가 되는 것 같아.",
+   null,
+   "야. 날 뽑은 사람도 페넬로페니까 이제부터 우린 직장 동료인 셈이야."
+  ],
+  [
+   "literal",
+   "Luisa",
+   "루이사",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Garcia",
+   "가르시아",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Luck is the last dying wish of those who think winning can happen by accident. Sweat on the other hand is for those who know it's a choice.",
+   "행운은 승리가 우연히 일어날 수 있다고 생각하는 사람들의 마지막 희망야. 반면에 땀은 그것이 선택이라는 것을 아는 사람들을 위한 것이야.",
+   null,
+   "우연히 이길 수도 있다고 믿는 사람들이 끝까지 바라는 건 행운이야. 승리가 선택에 달렸다는 걸 아는 사람들은 땀을 흘려."
+  ],
+  [
+   "literal",
+   "Fellow gym girl",
+   "동료 체육관녀",
+   null,
+   "같은 헬스장에 다니는 여자"
+  ],
+  [
+   "literal",
+   "Gym, working out, kick-boxing",
+   "체육, 운동, 킥복싱",
+   null,
+   "헬스장, 운동, 킥복싱"
+  ],
+  [
+   "literal",
+   "goes to the same gym and is incredibly fit. I think there's a lot that I can learn from her!",
+   "그녀는 같은 체육관에 다니고 있고, 믿을 수 없을 정도로 건강해. 그녀에게서 배울 수 있는 것이 많다고 생각해!",
+   null,
+   "나랑 같은 헬스장에 다니는데 몸이 정말 탄탄해. 배울 점이 많을 것 같아!"
+  ],
+  [
+   "literal",
+   "Joanna",
+   "조안나",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Carey",
+   "캐리",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "You don't have the power to make rainbows or waterfalls, sunsets or roses, but you do have the power to bless people by your words and smiles.",
+   "넌 무지개나 폭포, 일몰이나 장미를 만들어낼 힘은 없지만, 너의 말과 미소로 사람들을 축복할 힘은 있어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "New acquaintance",
+   "새로운 지인",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Wilderness, freedom",
+   "광야, 자유",
+   null,
+   "야생, 자유"
+  ],
+  [
+   "literal",
+   "조안나 is married to Ethan",
+   "조안나는 이단과 결혼했어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "and apparently they live together all the way in the mountains.",
+   "그리고 분명히 그들은 산속에서 함께 살고 있어.",
+   null,
+   "둘은 저 멀리 산속에서 함께 산다고 해."
+  ],
+  [
+   "literal",
+   "Ethan",
+   "이단",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Boone",
+   "부네",
+   null,
+   "분"
+  ],
+  [
+   "literal",
+   "You never know what may cross your path and fuel the wildness of your soul.",
+   "넌 무엇이 너의 길을 가로질러 너의 영혼의 광란을 부채질할 수 있는지 결코 알 수 없어.",
+   null,
+   "네 앞에 무엇이 불쑥 나타나 네 안의 야성을 깨울지는 알 수 없어."
+  ],
+  [
+   "literal",
+   "이단 is married to 조안나",
+   "이단은 조안나와 결혼했어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Sena",
+   "세나",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Park",
+   "박",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Kindness is seeing the best in others when they cannot see it in themselves.",
+   "친절함은 다른 사람이 그들 자신에게서 볼 수 없는 장점을 보는 것이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Fellow jogger",
+   "동료 조깅꾼",
+   null,
+   "나처럼 조깅하는 사람"
+  ],
+  [
+   "literal",
+   "Running",
+   "달리기",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "seems like a nice girl. I feel bad about what she had to go through... thank god I got there in time though!",
+   "그녀는 좋은 여자 같아. 난 그녀가 겪어야 했던 일에 대해 유감스럽게 생각해... 그래도 내 시간에 도착해서 다행이네! ",
+   null,
+   "괜찮은 애 같아. 그런 일을 겪었다니 마음이 안 좋아... 그래도 내가 제때 도착해서 정말 다행이야! "
+  ],
+  [
+   "literal",
+   "Abigail",
+   "애비게일",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "McKenzie",
+   "맥켄지",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Style is something each of us already has, all we need to do is find it.",
+   "스타일은 우리 모두가 이미 가지고 있는 것이고 우리가 해야 할 일은 그것을 찾는 것뿐이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Local store clerk",
+   "동네 가게 점원",
+   null,
+   null
+  ],
+  [
+   "regex",
+   "\\bFashion\\b",
+   "패션",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Store clerk",
+   "가게 점원",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "works at Georgino's and has a great fashion sense. I should probably go to her for fashion advice.",
+   "조지노에서 일하시고 패션 감각도 뛰어나야. 패션에 대한 조언을 구하러 가봐야 할 것 같아.",
+   null,
+   "조지노에서 일하는데 패션 감각이 정말 좋아. 옷차림에 대해 조언을 구하러 한번 찾아가 봐야겠어."
+  ],
+  [
+   "literal",
+   "August",
+   "오거스트",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Santana",
+   "산타나",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Feelings are much like waves. We can't stop them from coming but we can choose which one to surf.",
+   "감정은 파도와 매우 비슷해. 우린 파도가 오는 것을 막을 수 없지만 어떤 파도를 타야 할지 선택할 수 있어.",
+   null,
+   "감정은 파도와 비슷해. 밀려오는 파도를 막을 순 없지만, 어느 파도를 탈지는 고를 수 있어."
+  ],
+  [
+   "literal",
+   "Local surfer",
+   "동네 서퍼",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Surfing, Ocean",
+   "서핑, 바다",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is an amazing surfer!",
+   "정말 놀라운 서퍼야!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Nora",
+   "노라",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Newman",
+   "뉴만",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "A reader lives a thousand lives before he dies... The man who never reads lives only one.",
+   "한 명의 독자는 죽기 전에 천 명의 삶을 살아... 한 번도 읽지 않는 사람은 단 한 명만 살아.",
+   null,
+   "책을 읽는 사람은 죽기 전까지 천 번의 삶을 살아... 책을 한 권도 읽지 않는 사람은 단 한 번의 삶만 살지."
+  ],
+  [
+   "literal",
+   "Local librarian",
+   "동네 사서",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Books, reading",
+   "책, 독서",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Librarian",
+   "사서",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is a librarian and seems to have a fragile back.",
+   "그녀는 사서로 일하고 있는데 허리가 약한 것 같아.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Rudolph the Penguin",
+   "루돌프 펭귄",
+   null,
+   "펭귄 루돌프"
+  ],
+  [
+   "literal",
+   "Wentford University",
+   "웬트포드 대학교",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "WentfordUniversity",
+   "웬트포드대학교",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Westershire Bistro",
+   "웨스터셔 비스트로",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "WestershireBistro",
+   "웨스터셔비스트로",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Westershire",
+   "웨스터셔",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Achievements unlocked",
+   "업적 잠금 해제됨",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Episode",
+   "에피소드",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Growth",
+   "성장",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Includes episodes 1 - 5",
+   "1~5 에피소드를 포함해요",
+   null,
+   "에피소드 1~5가 포함되어 있어요"
+  ],
+  [
+   "literal",
+   "Join the Discord server",
+   "Discord 서버에 가입하세요",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Support me on Patreon",
+   "Patreon에서 날 지원해 주세요",
+   null,
+   "Patreon에서 저를 후원해 주세요"
+  ],
+  [
+   "literal",
+   "Purchase the game on Itch.io",
+   "Itch.io에서 게임을 구매하세요",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Purchase the game on Steam",
+   "Steam에서 게임을 구매하세요",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "English is the game's original and recommended language. Translations are still being worked on, if you want to help please contact me on Discord.",
+   "영어는 게임의 기본 언어이고 추천 언어입니다. 아직 번역 작업이 진행 중입니다. 도움을 원하시면 디스코드로 연락주세요.",
+   null,
+   "영어는 이 게임의 원어이자 권장 언어입니다. 번역은 아직 진행 중입니다. 번역을 돕고 싶으시면 디스코드로 연락해 주세요."
+  ],
+  [
+   "literal",
+   "Today I met an actual real life hero,",
+   "오늘 난 실제 영웅을 만났어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Say hello to our newest member,",
+   "우리의 새로운 멤버에게 인사를 전해.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Don't worry, detective",
+   "걱정하지 마, 형사.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is on the case.",
+   "사건 중이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "that is not very professional. I am still your principal.",
+   "그것은 전문적이지 않아. 난 여전히 너의 교장이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "while I appreciate the compliment",
+   "난 칭찬에 감사하지만",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I believe we should end the conversation here",
+   "난 우리가 여기서 대화를 끝내야 한다고 생각해.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "would it be alright if",
+   "만약...괜찮을까?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "and I borrowed your massage parlor this friday?",
+   "그리고 이번 금요일에 너의 마사지샵을 빌렸어?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Yeah... it's for",
+   "네... 그것은...위한 것이야",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "she's been working way too much lately.",
+   "그녀는 최근에 너무 많이 일하고 있어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "has been having some back pain from sitting behind her desk for so long, so I figured a massage might help.",
+   "너무 오랫동안 책상에 앉아 있어서 허리에 통증이 있어서 마사지를 받으면 도움이 될 것 같았어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "It's for",
+   "그것은...위한 것이야",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Haha, well I wasn't planning an orgy or anything of the sorts. This is for",
+   "하하, 글쎄, 난 그룹 섹스나 어떤 일을 안 계획허기로 했어. 그것은...위한 것이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "has been really busy with work lately and I would like to do something nice for her. Is it cool if we used your massage parlor this friday so I can give her a proper massage?",
+   "최근에 일이 너무 바빠서 그녀에게 뭔가 좋은 일을 해주고 싶어. 이번주 금요일에 너의 마사지 업소를 이용해서 그녀에게 제대로 마사지를 해주면 좋을까?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Look, it's not like I want to either. But it's for",
+   "이건 내가 원하는 것도 아니야. 하지만 그것은...위한 것이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I would rather never speak with you again, but this is for",
+   "난 너와  말을 다시 나누고 싶지 않는데 그것은...위한 것이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "so I'm putting my feelings aside for the moment, hope you can do the same.",
+   "그래서 난 내 감정을 잠시 접어두고 있어. 너도 그렇게 할 수 있기를 바래.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I'll keep that in mind... for now though I would really like to use the massage parlor for",
+   "내가 참고하도록 해... 난 지금은 마사지 업소를 꼭 이용하고 싶어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "her back's been hurting lately.",
+   "그녀의 등이 최근에 아프더구나.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Haha, well I wasn't planning an orgy or anything of the sorts. This is for",
+   "하하, 글쎄, 난 그룹 섹스나 어떤 일을 안 계획허기로 했어. 그것은...위한 것이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "It wouldn't be a pizza party without my favorite ",
+   "내가 좋아하는 피자가 없다면 피자 파티가 아닐 거야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Please tell me you'll be back soon.",
+   "곧 돌아오실 거라고 전해 줘.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "That's cool, no worries",
+   "괜찮아. 걱정 마.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Josiah",
+   "조사이아",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Rivers",
+   "리버스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "It takes a lifetime to learn how to live.",
+   "사는 법을 배우는 데는 평생이 걸려.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "라테시아's friend",
+   "라테샤의 친구",
+   null,
+   "라테시아의 친구"
+  ],
+  [
+   "literal",
+   "조사이아 is a friend of 라테시아, though I'm not exactly sure what the extent of their friendship is.",
+   "조사이아는 라테시아의 친구야. 그러나 그들의 우정의 정도가 어느 정도인지는 정확히 모르겠어.",
+   null,
+   "조사이아는 라테시아의 친구야. 둘이 얼마나 가까운지는 정확히 모르겠어."
+  ],
+  [
+   "literal",
+   "Poppins",
+   "포핀스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "포핀스BePoppin",
+   "PoppinsBePoppin",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "May ye have all the happiness and luck that life can hold — and at the end of your rainbows may ye find a pot of peanutbutter.",
+   "인생이 가질 수 있는 모든 행복과 행운을 누리기 바래 - 그리고 무지개 끝에는 땅콩 버터 한 통이 있을 거야.",
+   null,
+   "인생에서 누릴 수 있는 모든 행복과 행운이 그대에게 깃들기를 - 그리고 무지개 끝마다 땅콩버터 한 통을 찾기를."
+  ],
+  [
+   "literal",
+   "I don't care what he says, this dude is totally a leprechaun.",
+   "그가 뭐라고 하든 상관없어. 이 친구는 완전 레프리콘이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Jessica",
+   "제시카",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "The meeting of two personalities is like the contact of two chemical substances: if there is any reaction, both are transformed.",
+   "두 인격의 만남은 두 가지 화학 물질의 접촉과 같아: 반응이 있으면 둘 다 변형돼.",
+   null,
+   "두 인격의 만남은 두 화학 물질의 접촉과 같아. 반응이 일어나면 둘 다 변해."
+  ],
+  [
+   "literal",
+   "Chemistry expert",
+   "화학 전문가",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Science, chemistry",
+   "과학, 화학",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Research Scientist",
+   "연구 과학자",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "제시카 is an expert in the field of chemistry and all things science. She's also 레이첼's twin sister, and together they're going to be helping me with my current predicament...",
+   "제시카는 화학과 만물과학 분야의 전문가야. 그녀는 레이첼의 쌍둥이 자매이기도 하고 두 사람은 내가 지금 겪고 있는 곤경을 극복하도록 도와줄 거야...",
+   null,
+   "제시카는 화학을 비롯한 온갖 과학 분야의 전문가야. 레이첼의 쌍둥이 자매이기도 해. 두 사람이 내가 지금 처한 곤경을 헤쳐 나가도록 도와줄 거야..."
+  ],
+  [
+   "literal",
+   "Beautiful smile!",
+   "아름다운 미소!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Looking good ",
+   "좋아보이 ",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Damn girl! ",
+   "미친 여자! ",
+   null,
+   null
+  ],
+  [
+   "literal",
+   " You should post more!",
+   " 더 많이 포스팅해줘!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   " You better!",
+   " 그러셔야 합니다!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Really a lovely post from a lovely girl!",
+   "정말 사랑스러운 소녀가 쓴 사랑스러운 포스트야!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Oooohhh I love waterslides!! We should all go sometime!",
+   "우와, 난 물 미끄럼틀을 좋아해!! 우린 언젠가 모두 가야 해!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "What a view! That really looks amazing! Not to mention the beautiful scenery in the background",
+   "정말 전망이 좋구나! 정말 멋져 보이네! 배경의 아름다운 풍경은 말할 것도 없어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Hahaha! ",
+   "하하하! ",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "You were so drunk there!",
+   "거기서 너무 취했잖아!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Hot damn!",
+   "젠장!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I see where you got those tata's from.",
+   "그 '타타'라는 단어가 어디서 나온 건지 알겠어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Haha someone's drunk!",
+   "하하 누군가 취했어!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I see you're out running, keep it up",
+   "넌 달리고 있는 걸 보네. 계속 달려.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Awwww... that settles it!",
+   "어휴... 해결이 되네!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I'll be getting us some donuts soon!",
+   "난 곧 도넛을 사 올게!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Damn... looks like ",
+   "젠장... 뭔가",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is really giving it to her.",
+   "그녀에게 진짜로 주는 거야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "You show her who's boss!",
+   "누가 보스인지 보여줘!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Oh my... that's not a nice thing to do sweetie...",
+   "아휴... 그건 좋은 일이 아니야, 자기야...",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "are you two alright?",
+   "너희 둘 다 괜찮아?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "That tongue looks tasty.",
+   "저 혀가 맛있어 보이네.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "You free tonight?",
+   "오늘 밤 시간 있어?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "We should definitely go out more often",
+   "우린 꼭 더 자주 나가야겠어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Cause someone needs to tell the truth.",
+   "누군가는 진실을 말해야 하기 때문이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Just ignore her, she wishes she could be as awesome as you!",
+   "그냥 무시해. 그녀도 너처럼 멋진 여자가 되기를 바래!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "The better question would be, who am I not?",
+   "진짜 좋은 질문은 내가 누구야?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Relatively to you guys? Absolutely.",
+   "너들과 비교해? 물론이죠.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Now you've made me want to go and take the bus",
+   "이제 넌 날 버스를 타고 가고 싶게 만들었어.",
+   null,
+   "네 말 들으니까 나도 버스 타고 싶어지잖아."
+  ],
+  [
+   "literal",
+   "You really think I've never taken a bus before in my life?",
+   "내가 평생 버스를 한 번도 타본 적이 없을 거라고 생각해?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Little do you know, I was actually born on a bus.",
+   "넌 거의 알지 못해. 난 사실 버스에서 태어났어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Too cute!",
+   "너무 귀여워!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Hey, if you're laughing hard enough, you're def working your core!",
+   "야, 넌 충분히 크게 웃는다면, 넌 확실히 몸통을 단련하고 있는 거야!",
+   null,
+   "야, 배꼽 빠지게 웃으면 코어 운동 제대로 하는 거야!"
+  ],
+  [
+   "literal",
+   "I'm good. It's exhausting just to look at...",
+   "괜찮아. 보기만 해도 지치네...",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Thanks, but I'm just not interested in working out.",
+   "고맙지만, 난 운동에 관심이 없어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "No... maybe... no, let's just leave it at that.",
+   "아니... 아마도... 아니, 그냥 그걸로 끝내죠.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "So did I! Let's do this again luv!",
+   "나도 그랬어! 다시 한 번 해 보자, 자기야!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Absolutely babe!",
+   "물론이죠!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Hehe, we both were! Let's do this again luv!",
+   "하하, 우리 둘 다 그랬어! 다시 한 번 해 보자, 자기야!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Thanks babe!",
+   "고마워!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Haha, he wouldn't dare.",
+   "하하, 그는 감히 그러지 못할 거야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I wouldn't dare!",
+   "난 엄두가 안 나요!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "My pleasure, see you next time chica!",
+   "천만에요, 다음에 널 다시 만나!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Don't tell me you're training to get that buff as well? I'll be too scared to mess with you anymore.",
+   "설마 그 버프를 얻기 위해 훈련하는 건 아니겠지? 더 이상 널 괴롭히기에는 너무 무서울 것이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "We can't wait to see you again!",
+   "우린 널 다시 만나고 싶어!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Thank you... almost felt like I was the crazy one...",
+   "고마워... 제가 미친 사람인 것 같은 느낌이 들어...",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "You should come by and have a dive yourself next time! I guarantee you'll love it!",
+   "다음에 와서 직접 다이빙해 봐! 난 정말 좋아할 거라고 보장해!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Don't be shy, if you're not a hero then no one is",
+   "부끄러워하지 마. 넌 영웅이 아니면 아무도 영웅이 아니야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Don't tell me you've been cast in the MCU",
+   "설마 MCU에 캐스팅된 건 아니겠어.",
+   null,
+   "설마 MCU에 캐스팅된 건 아니겠지?"
+  ],
+  [
+   "literal",
+   "Well, you certainly would've nailed it",
+   "음, 넌 분명히 그것을 못박았을 거야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Yes, I'm all good, thanks to you",
+   "네, 너 덕분에 잘 지내.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Likewise! Hope to see you soon again!",
+   "마찬가야! 곧 다시 만나기를 바래!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Wise words!",
+   "현명한 단어!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "No problem! Happy to hear you like them, they really suited you!",
+   "문제가 없어! 넌 마음에 들어서 기뻐. 너에게 정말 잘 어울렸어!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "We demand a post of you wearing 'em!",
+   "우린 네가 옷을 입는 포스트를 요구해!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I know there's way worse out there, but this is still retarded...",
+   "더 나쁜 게 있다는 건 알지만, 이건 아직도 지연되고 있어...",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Thanks! That'll be you in no time!",
+   "고마워! 곧 도착할 거예요!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Ohh wow! I didn't know you surfed?",
+   "휴! 서핑하는 줄 몰랐어?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Huh? How could that possibly help?",
+   "어? 그게 어떻게 도움이 될까?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "That would be lovely!",
+   "정말 멋질 것 같아!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "It shall be done, and all shall bow before it!",
+   "그것은 이루어질 거야. 그리고 모든 사람이 그것 앞에 머리를 숙일 거야!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Thank you!",
+   "고마워!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Who are you calling a troll? I'm freaking huge!",
+   "누구를 트롤이라고 불러? 내가 엄청 커!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Haha thank you",
+   "하하, 고마워.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "We're quite used to our fair share of weirdos.",
+   "우린 이상한 사람들에 꽤 익숙해.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "You bet your ass it wasn't bad.",
+   "넌 엉덩이가 나쁘지 않았다고 장담해.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I have no idea how you managed to get the famous",
+   "어떻게 그 유명한 것을 얻을 수 있었는지 모르겠어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "to give you a foot massage...",
+   "발 마사지를 해줘...",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "It's ok, no one blames you for feeling that way.",
+   "괜찮아. 네가 그렇게 느끼는 것을 비난하는 사람은 아무도 없어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "What she said!",
+   "그녀가 뭘 말했어!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "It took some effort",
+   "노력이 약간 필요했어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "But I think we're pretty good at it by now!",
+   "하지만 우린 이제 꽤 잘 해내고 있다고 생각해!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I'm with ",
+   "난 와 동의해 ",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "is there anything we can do to help",
+   "우리가 도울 수 있는 게 있어?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I couldn't agree more!",
+   "전적으로 동의해!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "You should watch what you say, they seem nice on the outside, but before you know it they'll start an uprising and take over the earth. Mark my words.",
+   "네 말을 조심해. 겉보기에는 괜찮아 보이지만, 알아차리기도 전에 반란을 일으켜 지구를 장악하게 될 거야. 내 말을 기억해라.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Totes!",
+   "물론!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "That's a hot looking back!",
+   "저 등은 섹시한 등이야!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "No cliffs nearby and I suck at traps...",
+   "근처에 절벽도 없고, 함정도 못 쓰잖아...",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I make a pretty good pickpocket, but alas it hasn't been very helpful in dealing with this owlbear...",
+   "난 소매치기를 꽤 잘하지만 안타깝게도 이 부엉이 곰을 다루는데 큰 도움이 되지 않았어...",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Thanks cutie",
+   "고마워, 귀여미",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Damn... I'm not sure if I can still call this ass kissing...",
+   "젠장... 이걸 아직도 엉덩이 뽀뽀라고 부를 수 있을지 모르겠어...",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "you might be stuck so far up her ass we would need a crane to get you out.",
+   "네가 그녀의 엉덩이 깊숙이 갇혔을지도 모르니까 크레인이 필요할 거야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "On the one hand I agree, but on the other hand I should also consider my position when posting on social media, and on that front I have failed.",
+   "한편으로는 동의하지만, 다른 한편으로는 소셜 미디어에 글을 올릴 때 제 입장도 고려해야 하고, 그 면에서 난 실패했어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Shut up.",
+   "입 닥쳐.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Now you do...",
+   "이제 넌...",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "What she said. Are you all really that starved for entertainment?",
+   "그녀가 뭐라고 했냐. 정말 그렇게까지 재미를 원해?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Of course! Don't forget to thank me if you go viral and become popular!",
+   "물론이죠! 바이럴이 되어 인기를 얻으면 나에게 감사하는 것을 잊지 마!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Does the initial question mark the beginning of a riddle or does the existence of a riddle invite the first question?",
+   "첫 번째 질문이 수수께끼의 시작을 알리는 것인가, 아니면 수수께끼의 존재가 첫 번째 질문을 불러오는 것인가?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I heard it's gay fish.",
+   "게이 물고기라고 들었어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Ahahaha! Yeah, we just kept going and going... I don't even know how many rounds we did",
+   "아하하하! 그래, 우리는 계속 쭉 갔어... 몇 라운드를 했는지도 모르겠어",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Well... I did send you a pic of my awesome character.",
+   "글쎄... 내 멋진 캐릭터 사진을 보냈어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I shall allow it.",
+   "난 그것을 허락하겠어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Please do think of pizza, my young friend.",
+   "피자를 생각해 줘, 나의 젊은 친구여.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Let's beat up some goats together!",
+   "같이 염소를 때려눕히자!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Thanks! I was so glad you were there, wouldn't have been as fun otherwise.",
+   "고마워! 네가 거기에 있어서 정말 기뻤어. 그렇지 않았다면 그렇게 재미있지 않았을 거야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I would, but unfortunately the smell of puke makes me think of you.",
+   "그러고 싶어. 하지만 불행히도 구토 냄새 때문에 네가 생각나.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Takes one to know one!",
+   "하나를 알려면 하나가 필요해!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Hahaha thanks babe! And everyone else too!",
+   "하하하 고마워! 그리고 다른 사람들도!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Hmmm... wonder why ",
+   "음... 왜 그럴까",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "gets a special mention?",
+   "특별히 언급된 게 있어?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Hahaha ",
+   "하하하",
+   null,
+   null
+  ],
+  [
+   "literal",
+   " Thx!",
+   "고마워!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Haha! Shut up!",
+   "하하! 닥쳐!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "That's not how you give a compliment, slut.",
+   "칭찬은 그렇게 하면 안 돼, 개년아.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Not bad? Are you stupid?",
+   "나쁘지 않네? 너 멍청한 거야?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "No, that's you!",
+   "아니, 바로 너야!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Love you more!!",
+   "더 사랑해!!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Oh my... you are more than welcome to come collect it in person, miss IRS.",
+   "아, 국세청장님, 직접 오셔서 받으면 돼.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "BANANA!",
+   "바나나!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I don't get it...?",
+   "이해가 안 돼...?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Pumpkins? Am I missing something?",
+   "호박? 내가 뭔가 놓친 건가?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Maybe if we took one with you in the middle.",
+   "아마도 우리가 널 중간에 데려가는 것이 좋을 것 같아.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Hahaha! Good one!",
+   "하하하! 잘했어!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "You're welcome to come and talk to it whenever you want",
+   "언제든지 와서 이야기해도 좋아.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I can understand why... I need to see it in person.",
+   "그 이유는 알겠어... 직접 봐야겠어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Who's that hot blonde you're dancing with? Haven't seen her before.",
+   "너랑 춤추는 그 핫 블론드 누구야? 전에 본 적 없어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "just straight up vibing in the back, haha!",
+   "그냥 뒤에서 진짜로 분위기 즐기고 있는 거야, 하하!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Wow! So pretty, right ",
+   "우와! 참 예쁘죠?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "You should come over again...",
+   "넌 다시 와야 해...",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Have you ever given a fj?",
+   "넌 fj를 준 적이 있어?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "I suppose she's not too bad... kind of cute actually.",
+   "그녀는 그렇게 나쁘지 않은 것 같아... 사실 꽤 귀엽죠.",
+   null,
+   "뭐, 그리 나쁘진 않은 것 같아... 사실 꽤 귀엽네."
+  ],
+  [
+   "literal",
+   "Science, Experiments, Good students",
+   "과학, 실험, 좋은 학생들",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "It's complicated",
+   "복잡해",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Cuck",
+   "바람둥이",
+   null,
+   "커컬드"
+  ],
+  [
+   "literal",
+   "Rough sex",
+   "거친 섹스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Getting kneed in the nuts",
+   "고환에 무릎을 맞아",
+   null,
+   "불알을 무릎으로 얻어맞는 것"
+  ],
+  [
+   "literal",
+   "Failure, pressure, expectations, being alone",
+   "실패, 압박, 기대, 혼자 있는 것",
+   null,
+   null
+  ],
+  [
+   "literal",
+   ", Bananas",
+   "바나나",
+   null,
+   ", 바나나"
+  ],
+  [
+   "literal",
+   "could you come to the lab today?",
+   "오늘 연구실에 올 수 있어?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Congrats ",
+   "축하해",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Welcome to the family!",
+   "우리 가족에 오는 것을 환영해!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Welcome to the world of capitalism.",
+   "자본주의 세계에 오는 것을 환영해.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Awesome! I'll be sure to visit you there soon.",
+   "대박! 곧 그곳에 꼭 놀러갈게.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Thanks! It was great working with you.",
+   "고마워! 너와 함께 일할 수 있어서 좋았어.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Oh wow, I love the",
+   "우와, 너무 좋아.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "might run into you there sometime",
+   "언젠가 그곳에서 너와 마주칠지도 몰라.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   " Omg! That's at the amusement park, right? I want to go there too! Hahaha!",
+   " 어머나! 저기 놀이공원에 있죠? 나도 거기 가고 싶어! 하하하!",
+   null,
+   " 어머! 저거 놀이공원에 있는 거 맞지? 나도 거기 가고 싶어! 하하하!"
+  ],
+  [
+   "literal",
+   " Haha, how come we've never been there?",
+   " 하하, 왜 우린 거기에 한 번도 가본 적이 없어?",
+   null,
+   null
+  ],
+  [
+   "literal",
+   " Yet you have just used your words to describe your feelings. Thus thou hast failed thine own reputation.",
+   " 그런데 넌 너의 감정을 묘사하는 데에만 그 말을 사용했으니, 네 자신의 평판을 실추시킨 셈이야.",
+   null,
+   " 허나 그대는 방금 말로 자기 감정을 표현하지 않았는가. 그리하여 그대는 스스로 명성에 먹칠을 하였도다."
+  ],
+  [
+   "literal",
+   " You bet I am. I know all kinds of tricks that would blow your mind ",
+   " 물론이죠. 난 널 놀라게 할 만한 온갖 종류의 기술을 알고 있어 ",
+   null,
+   " 당연하지. 널 깜짝 놀라게 할 재주라면 별별 걸 다 알고 있거든 "
+  ],
+  [
+   "literal",
+   " Absolutely. Bunch of cunts is what they are.",
+   " 당연하지. 그들은 다 개년들이야.",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Hey... so ",
+   "야... 그럼 ",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Hey",
+   "야",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Thanks!",
+   "고마워!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Nope!",
+   "아니야!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "and I are neighbours!",
+   "그리고 난 이웃이야!",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Thanks",
+   "고마워요",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Look at ",
+   "에 봐",
+   null,
+   null
+  ],
+  [
+   "literal",
+   " and ",
+   "그리고",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "View all",
+   "모두보기",
+   null,
+   "댓글"
+  ],
+  [
+   "literal",
+   "comments",
+   "댓글",
+   null,
+   "개 모두 보기"
+  ],
+  [
+   "regex",
+   "\\blove\\b",
+   "사랑",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Saved posts",
+   "저장된 포스트들",
+   null,
+   "저장한 게시물"
+  ],
+  [
+   "literal",
+   "Saved post",
+   "저장된 포스",
+   null,
+   "저장한 게시물"
+  ],
+  [
+   "literal",
+   "Contacts online",
+   "온라인 연락처",
+   null,
+   "접속 중인 연락처"
+  ],
+  [
+   "literal",
+   "Nanny",
+   "엄마",
+   "marty_party",
+   null
+  ],
+  [
+   "literal",
+   "nanny",
+   "엄마",
+   "marty_party",
+   null
+  ],
+  [
+   "literal",
+   "Nanny",
+   "보모",
+   "not marty_party",
+   null
+  ],
+  [
+   "literal",
+   "nanny",
+   "보모",
+   "not marty_party",
+   null
+  ],
+  [
+   "literal",
+   "Mother",
+   "어머니",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "mother",
+   "어머니",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Mommy",
+   "엄마",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "mommy",
+   "엄마",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Mom",
+   "엄마",
+   null,
+   null
+  ],
+  [
+   "regex",
+   "\\bmom\\b",
+   "엄마",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Daddy",
+   "아빠",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Willy",
+   "윌리",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Addy",
+   "아담",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Bethy",
+   "엘리자베스",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "The neighbours",
+   "이웃들",
+   null,
+   null
+  ],
+  [
+   "literal",
+   "Big아빠D",
+   "BigDaddyD",
+   null,
+   null
+  ]
+ ],
+ "complete_joins": [
+  {
+   "source": "Penelope works at Westershire Bistro and is the one that hired me, so from now on I guess we're co-workers.",
+   "loose": "웨스터셔 비스트로 야.",
+   "tight": "웨스터셔 비스트로야."
+  }
+ ]
+}

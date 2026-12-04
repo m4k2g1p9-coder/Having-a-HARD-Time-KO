@@ -1,0 +1,77 @@
+[
+ {
+  "n": 31816,
+  "en": "With my girl {color=#00a0e6}@In sha'Allah{/color}! {color=#00a0e6}#Happy #Friends{/color}",
+  "new": "친구 {color=#00a0e6}@In sha'Allah{/color}랑 같이! {color=#00a0e6}#Happy #Friends{/color}",
+  "preserve": [
+   "@In sha'Allah",
+   "#Happy #Friends"
+  ]
+ },
+ {
+  "n": 31857,
+  "en": "{color=#00a0e6}@WestershireBistro{/color} Do you have nuts tho?",
+  "new": "{color=#00a0e6}@WestershireBistro{/color} 근데 거기 견과류도 있어?",
+  "preserve": [
+   "@WestershireBistro"
+  ]
+ },
+ {
+  "n": 31895,
+  "en": "{color=#00a0e6}@SenaThor{/color} I wouldn't call myself a hero, but I'm glad I ran into you!",
+  "new": "{color=#00a0e6}@SenaThor{/color} 내가 영웅씩이나 될까 싶지만, 우연히 만나서 반가웠어!",
+  "preserve": [
+   "@SenaThor"
+  ]
+ },
+ {
+  "n": 31896,
+  "en": "{color=#00a0e6}@SenaThor{/color} That's a great picture! Hope you're doing well {image=images/Phone/eterni/emojis/eterni_emoji_heart_small.png}",
+  "new": "{color=#00a0e6}@SenaThor{/color} 사진 잘 나왔네! 잘 지내고 있길 바라 {image=images/Phone/eterni/emojis/eterni_emoji_heart_small.png}",
+  "preserve": [
+   "@SenaThor"
+  ]
+ },
+ {
+  "n": 32361,
+  "en": "I suppose I had fun, haha. {color=#00a0e6}@TheOneLen420{/color} Thanks for taking me with you. {color=#00a0e6}#Stardust #Friends{/color}",
+  "new": "재밌었던 것 같아, 하하. {color=#00a0e6}@TheOneLen420{/color} 데려가 줘서 고마워. {color=#00a0e6}#Stardust #Friends{/color}",
+  "preserve": [
+   "@TheOneLen420",
+   "#Stardust #Friends"
+  ]
+ },
+ {
+  "n": 32556,
+  "en": "Today was so much fun! {image=images/Phone/eterni/emojis/eterni_emoji_heart.png} {color=#00a0e6}#AmusementPark #Fun{/color}",
+  "new": "오늘 정말 재미있었어! {image=images/Phone/eterni/emojis/eterni_emoji_heart.png} {color=#00a0e6}#AmusementPark #Fun{/color}",
+  "preserve": [
+   "#AmusementPark #Fun"
+  ]
+ },
+ {
+  "n": 32843,
+  "en": "{color=#00a0e6}@SenaThor{/color} Thanks, looking forward to it too! {color=#00a0e6}@LuccyTheUsurper{/color} No, can't say that I have.",
+  "new": "{color=#00a0e6}@SenaThor{/color} 고마워, 나도 기대돼! {color=#00a0e6}@LuccyTheUsurper{/color} 아니, 캐스팅된 건 아니야.",
+  "preserve": [
+   "@SenaThor",
+   "@LuccyTheUsurper"
+  ]
+ },
+ {
+  "n": 33013,
+  "en": "{color=#00a0e6}@SenaThor{/color} Looking forward to it too!",
+  "new": "{color=#00a0e6}@SenaThor{/color} 나도 기대돼!",
+  "preserve": [
+   "@SenaThor"
+  ]
+ },
+ {
+  "n": 33091,
+  "en": "{color=#00a0e6}#ReleaseTheJacksonCut{/color}",
+  "new": "{color=#00a0e6}#ReleaseTheJacksonCut{/color}",
+  "preserve": [
+   "#ReleaseTheJacksonCut"
+  ]
+ }
+]

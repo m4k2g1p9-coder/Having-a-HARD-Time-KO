@@ -1,0 +1,114 @@
+[
+ {
+  "n": 33195,
+  "pattern": "So\\ me\\ n\\ ([^\\r\\n{}]{1,80}?)\\ are\\ leaving\\ as\\ well,\\ we'll\\ see\\ you\\ there\\ ok\\?",
+  "new": "그럼 나랑 %s도 이제 출발할게. 거기서 보자, 응?",
+  "source_file": "game/phone_chats.rpy",
+  "source_line": 1043,
+  "official_examples_preserved": [
+   "So me n Marianne are leaving as well, we'll see you there ok?"
+  ]
+ },
+ {
+  "n": 33199,
+  "exact": {
+   "It wouldn't be a pizza party without my favorite Anna{image=images/Phone/eterni/emojis/eterni_emoji_wink.png} Please tell me you'll be back soon.": "내가 제일 좋아하는 안나 없으면 피자 파티가 아니지!{image=images/Phone/eterni/emojis/eterni_emoji_wink.png} 얼른 돌아온다고 해 줘.",
+   "It wouldn't be a pizza party without my favorite Mom{image=images/Phone/eterni/emojis/eterni_emoji_wink.png} Please tell me you'll be back soon.": "내가 제일 좋아하는 엄마 없으면 피자 파티가 아니지!{image=images/Phone/eterni/emojis/eterni_emoji_wink.png} 얼른 돌아온다고 해 줘."
+  },
+  "new": "내가 제일 좋아하는 %s 없으면 피자 파티가 아니지!{image=images/Phone/eterni/emojis/eterni_emoji_wink.png} 얼른 돌아온다고 해 줘.",
+  "source_file": "game/phone_chats.rpy",
+  "source_line": 1116
+ },
+ {
+  "n": 33203,
+  "pattern": "Is\\ it\\ bad\\ that\\ I\\ want\\ to\\ change\\ places\\ with\\ ([^\\r\\n{}]{1,80}?)\\?",
+  "new": "내가 %s 자리에 있고 싶다는 게 이상한가?",
+  "source_file": "game/phone_chats.rpy",
+  "source_line": 3201,
+  "official_examples_preserved": [
+   "Is it bad that I want to change places with Rudolph the Penguin?"
+  ]
+ },
+ {
+  "n": 33205,
+  "pattern": "Hey\\.\\.\\.\\ so\\ ([^\\r\\n{}]{1,80}?)\\ has\\ been\\ really\\ busy\\ with\\ work\\ lately\\ and\\ I\\ would\\ like\\ to\\ do\\ something\\ nice\\ for\\ her\\.\\ Is\\ it\\ cool\\ if\\ we\\ used\\ your\\ massage\\ parlor\\ this\\ friday\\ so\\ I\\ can\\ give\\ her\\ a\\ proper\\ massage\\?",
+  "new": "저기… %s 말인데, 요즘 일로 너무 바빠서 좀 챙겨 주고 싶어. 이번 금요일에 우리 둘이 네 마사지샵 좀 써도 될까? 제대로 마사지해 주고 싶어서.",
+  "source_file": "game/phone_chats.rpy",
+  "source_line": 3329,
+  "official_examples_preserved": []
+ },
+ {
+  "n": 33215,
+  "pattern": "Look,\\ it's\\ not\\ like\\ I\\ want\\ to\\ either\\.\\ But\\ it's\\ for\\ ([^\\r\\n{}]{1,80}?),\\ her\\ back's\\ been\\ hurting\\ lately\\.\\.\\.",
+  "new": "나도 이러고 싶어서 그러는 건 아니야. 그래도 요즘 허리가 아픈 %s한테 해 주려는 거야…",
+  "source_file": "game/phone_chats.rpy",
+  "source_line": 3361,
+  "official_examples_preserved": []
+ },
+ {
+  "n": 33216,
+  "pattern": "I\\ would\\ rather\\ never\\ speak\\ with\\ you\\ again,\\ but\\ this\\ is\\ for\\ ([^\\r\\n{}]{1,80}?)\\ so\\ I'm\\ putting\\ my\\ feelings\\ aside\\ for\\ the\\ moment,\\ hope\\ you\\ can\\ do\\ the\\ same\\.",
+  "new": "솔직히 너랑 다시는 얘기하고 싶지 않아. 그래도 %s 생각해서 지금은 감정 접어 둘게. 너도 그랬으면 좋겠어.",
+  "source_file": "game/phone_chats.rpy",
+  "source_line": 3361,
+  "official_examples_preserved": []
+ },
+ {
+  "n": 33220,
+  "pattern": "Say,\\ if\\ I\\ find\\ ([^\\r\\n{}]{1,80}?),\\ could\\ I\\ lick\\ your\\ foot\\ too\\?",
+  "new": "근데 %s 찾으면 나도 총장님 발 핥아 봐도 돼?",
+  "source_file": "game/phone_chats.rpy",
+  "source_line": 3207,
+  "official_examples_preserved": [
+   "Say, if I find Rudolph the Penguin, could I lick your foot too?"
+  ]
+ },
+ {
+  "n": 33221,
+  "pattern": "Speaking\\ of\\ curiosity\\.\\.\\.\\ I'm\\ just\\ wondering\\.\\.\\.\\ if\\ I\\ were\\ to\\ find\\ ([^\\r\\n{}]{1,80}?),\\ could\\ I\\ lick\\ your\\ foot\\ too\\?",
+  "new": "궁금하다는 얘기가 나온 김에… 그냥 궁금해서 그러는데… 혹시 %s 찾으면 나도 총장님 발 핥아 봐도 돼?",
+  "source_file": "game/phone_chats.rpy",
+  "source_line": 3210,
+  "official_examples_preserved": [
+   "Speaking of curiosity... I'm just wondering... if I were to find Rudolph the Penguin, could I lick your foot too?"
+  ]
+ },
+ {
+  "n": 33225,
+  "pattern": "Will\\ do\\.\\.\\.\\ and\\ ([^\\r\\n{}]{1,80}?)\\.\\.\\.\\ I'm\\ so,\\ so\\ sorry\\ about\\.\\.\\.\\ you\\ know\\.\\.\\.",
+  "new": "그럴게… 그리고 %s… 정말, 정말 미안해… 그 일 말이야…",
+  "source_file": "game/phone_chats.rpy",
+  "source_line": 2137,
+  "official_examples_preserved": [
+   "Will do... and Marianne... I'm so, so sorry about... you know..."
+  ]
+ },
+ {
+  "n": 33231,
+  "pattern": "I'll\\ keep\\ that\\ in\\ mind\\.\\.\\.\\ for\\ now\\ though\\ I\\ would\\ really\\ like\\ to\\ use\\ the\\ massage\\ parlor\\ for\\ ([^\\r\\n{}]{1,80}?),\\ her\\ back's\\ been\\ hurting\\ lately\\.",
+  "new": "그 말은 기억해 둘게… 일단 요즘 허리가 아픈 %s한테 마사지해 주려고 마사지숍을 꼭 쓰고 싶어.",
+  "source_file": "game/phone_chats.rpy",
+  "source_line": 3350,
+  "official_examples_preserved": []
+ },
+ {
+  "n": 33232,
+  "pattern": "Shit,\\ you\\ know\\ ([^\\r\\n{}]{1,80}?)\\ and\\ I\\ have\\ to\\ visit\\ his\\ grandma\\ in\\ the\\ hospital\\ today\\.\\ Can't\\ we\\ go\\ see\\ Ms\\.\\ ([^\\r\\n{}]{1,80}?)\\ together\\ some\\ other\\ time\\?",
+  "new": "젠장, 오늘 나 %s하고 걔네 할머니 병문안 가야 하는 거 알잖아. %s 씨는 다음에 같이 만나러 가면 안 돼?",
+  "source_file": "game/phone_chats.rpy",
+  "source_line": 2269,
+  "official_examples_preserved": [
+   "Shit, you know Peter and I have to visit his grandma in the hospital today. Can't we go see Ms. Turner together some other time?"
+  ]
+ },
+ {
+  "n": 33236,
+  "pattern": "I\\ do\\ hope\\ that\\ this\\ task\\ will\\ help\\ enable\\ you\\ and\\ ([^\\r\\n{}]{1,80}?)\\ to\\ do\\ some\\ self\\ reflection\\ as\\ well\\.\\ I\\ wish\\ you\\ both\\ good\\ luck\\.",
+  "new": "이 과제가 너랑 %s에게 스스로를 돌아보는 계기도 되면 좋겠어요. 두 사람 모두 행운을 빌어요.",
+  "source_file": "game/phone_chats.rpy",
+  "source_line": 3303,
+  "official_examples_preserved": [
+   "I do hope that this task will help enable you and Hannah to do some self reflection as well. I wish you both good luck."
+  ]
+ }
+]
