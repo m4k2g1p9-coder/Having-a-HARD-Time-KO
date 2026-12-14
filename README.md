@@ -4,16 +4,18 @@ Windows용 **Having a HARD Time Steam판 0.5.2**의 비공식 한국어 패치�
 
 ## 패치 받기
 
-[**설치용 ZIP 다운로드 · 0.5.2-r2**](https://github.com/m4k2g1p9-coder/Having-a-HARD-Time-KO/releases/download/v0.5.2-r2/Having-a-HARD-Time-KO-0.5.2-r2-install.zip)
+[**설치용 ZIP 다운로드 · v1.20**](https://github.com/m4k2g1p9-coder/Having-a-HARD-Time-KO/releases/download/v1.20/Having-a-HARD-Time-KO-v1.20-install.zip)
+
+v1.20에서는 게임 폴더를 확인하고 직접 고를 수 있는 설치 창을 넣었습니다. 설치 창은 레지스트리를 읽거나 쓰지 않습니다. 번역 내용은 이전 판(0.5.2-r2)과 같아서, 이전 판을 설치했다면 다시 설치하지 않아도 됩니다.
 
 ## 설치
 
 1. 게임을 저장하고 종료합니다.
-2. Steam 라이브러리에서 게임을 우클릭한 뒤 **관리 → 로컬 파일 보기**를 선택합니다.
-3. ZIP을 풀고 `game` 폴더를 게임 설치 폴더에 복사합니다. 이전 버전에서 업데이트할 때는 덮어쓰기를 허용합니다.
+2. ZIP을 모두 풀고 `한글패치 설치.cmd`를 실행합니다. 설치 창이 Steam 라이브러리에서 게임 폴더를 찾아 채웁니다. 찾지 못했다면 Steam 라이브러리에서 게임을 우클릭한 뒤 **관리 → 로컬 파일 보기**로 연 폴더를 **[찾아보기...]**로 고르거나 창에 끌어다 놓습니다.
+3. **[설치]**를 누릅니다. 이전 버전에서 업데이트할 때는 파일을 덮어씁니다. 설치 창 없이 직접 넣으려면 ZIP 안의 `game` 폴더를 게임 설치 폴더에 복사하고 덮어쓰기를 허용합니다.
 4. 게임을 다시 실행하고 **Settings / Options → Language → 한국어**를 선택합니다.
 
-설치 후 게임 폴더에 `game/haht_ko/typography.rpy`가 있으면 올바른 위치입니다. 패치를 제거하려면 게임을 종료한 뒤 `game/haht_ko`만 삭제하세요.
+설치 후 게임 폴더에 `game/haht_ko/typography.rpy`가 있으면 올바른 위치입니다. 패치를 제거하려면 게임을 종료한 뒤 `한글패치 설치.cmd`를 실행해 **[제거]**를 누르거나 `game/haht_ko`만 삭제하세요.
 
 ## 번역과 글꼴
 
@@ -25,4 +27,4 @@ Ren’Py 8.3.4에서 한국어 → 영어 → 한국어 전환과 주요 대사�
 
 ## 배포 파일 확인
 
-설치용 ZIP의 SHA-256은 `6dab3288968eba434c68672069bd51be8f5261350d6c50e7674fe259526a256f`입니다. 포함된 글꼴은 SIL Open Font License 1.1로 배포됩니다. [글꼴별 라이선스](game/haht_ko/licenses) · [글꼴 출처](game/haht_ko/font_sources.json)
+설치용 ZIP의 SHA-256은 `eebdbe3731b614f6e5db58adb043eb968cf5694beac22e922a1e66a77010b77c`입니다. 포함된 글꼴은 SIL Open Font License 1.1로 배포됩니다. [글꼴별 라이선스](game/haht_ko/licenses) · [글꼴 출처](game/haht_ko/font_sources.json)

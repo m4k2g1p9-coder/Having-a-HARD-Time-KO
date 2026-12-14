@@ -1,0 +1,41 @@
+{
+    "title":  "Having a HARD Time 한국어 패치",
+    "note":  "게임 폴더(game 폴더가 든 Having a HARD Time 폴더)를 확인하고 [설치]를 누르세요. 설치 뒤 게임 설정의 Language에서 한국어를 고릅니다.",
+    "games":  [
+                  {
+                      "name":  "Having a HARD Time",
+                      "detect":  [
+                                     "game"
+                                 ],
+                      "detectAny":  [
+                                        "renpy",
+                                        "lib"
+                                    ],
+                      "steamDirs":  [
+                                        "Having a HARD Time"
+                                    ],
+                      "actions":  [
+                                      {
+                                          "id":  "install",
+                                          "label":  "설치",
+                                          "copy":  [
+                                                       {
+                                                           "from":  "game",
+                                                           "to":  "game"
+                                                       }
+                                                   ],
+                                          "done":  "설치를 마쳤습니다. 게임 설정의 Language에서 한국어를 고르세요."
+                                      },
+                                      {
+                                          "id":  "restore",
+                                          "label":  "제거",
+                                          "remove":  [
+                                                         "game\\haht_ko"
+                                                     ],
+                                          "confirm":  "한글패치(game\\haht_ko 폴더)를 지울까요?",
+                                          "done":  "한글패치를 지웠습니다."
+                                      }
+                                  ]
+                  }
+              ]
+}
